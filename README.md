@@ -49,13 +49,13 @@ Tài liệu Đặc tả
 28/11/2024
 Tạo tài liệu
 khởi tạo file
-Thành Thiện
+
 DSS 1.0
 Bổ sung hình ảnh
 05/01/2025
 hình 11
 chèn ảnh
-Thành Thiện
+
 DSS 1.5
 
 
@@ -317,13 +317,6 @@ Quản lý tài khoản cá nhân
 
 
 
-
-
-
-
-
-
-
 2. Phân loại Người dùng
 Các đối tượng tương tác với hệ thống gồm: Guest, Customer, Admin và Employee( bao gồm Sales Staff, Delivery Staff và  Manager) Được thể hiện trên sơ đồ sau:
 
@@ -396,19 +389,7 @@ Hình 10: Sequence diag thêm nhân viên
 +Hệ thống không bị ảnh hưởng bởi các tấn công thông thường như SQL Injection
 
     VI. Các yêu cầu khác
--Hệ thống thông báo: Gửi thông báo qua email hoặc ứng dụng khi có sự kiện quan trọng (hết hàng, bảo trì hệ thống, các chương trình khuyến mãi,....).
+-Hệ thống thông báo: Gửi thông báo qua email hoặc ứng dụng khi có sự kiện quan trọng (hết hàng, bảo trì hệ thống, các chương trình khuyến mãi,...).
 
     VII. Phục Lục
 
-
-
-
-
-
-
-
-		<img width="850" height="1100" alt="1752284833330" src="https://github.com/user-attachments/assets/a7f6f5f8-1b66-42c3-8cd0-230a80eb6d6a" />
-
-#   D i a m o n d S h o p  
- #   D i a m o n d S h o p  
- 
